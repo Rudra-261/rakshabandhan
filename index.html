@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Raksha Bandhan ❤️</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        min-height: 100vh;
+        overflow-x: hidden;
+        color: #fff;
+        background:
+            radial-gradient(circle at top, #ffb347 0%, transparent 35%),
+            linear-gradient(135deg, #6a0dad, #d4145a, #ff6f00);
+    }
+
+    /* ---------- FLOATING DECORATIONS ---------- */
+
+    .floating {
+        position: fixed;
+        top: -50px;
+        font-size: 25px;
+        animation: fall linear infinite;
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    @keyframes fall {
+        0% {
+            transform: translateY(-50px) rotate(0deg);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(110vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    /* ---------- MAIN CONTAINER ---------- */
+
+    .container {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 1100px;
+        margin: auto;
+        padding: 25px 20px 50px;
+        text-align: center;
+    }
+
+    /* ---------- TOP DECORATION ---------- */
+
+    .top-decoration {
+        font-size: 35px;
+        letter-spacing: 12px;
+        margin-top: 10px;
+        animation: sparkle 2s infinite alternate;
+    }
+
+    @keyframes sparkle {
+        from {
+            transform: scale(1);
+        }
+        to {
+            transform: scale(1.08);
+            text-shadow: 0 0 20px #fff;
+        }
+    }
+
+    /* ---------- TITLE ---------- */
+
+    h1 {
+        margin-top: 25px;
+        font-size: clamp(42px, 8vw, 85px);
+        font-family: Georgia, serif;
+        color: #fff;
+        text-shadow:
+            0 0 10px #ffdd55,
+            0 0 25px #ff9d00,
+            0 0 45px #ff4d00;
+        animation: titleGlow 2s infinite alternate;
+    }
+
+    @keyframes titleGlow {
+        from {
+            text-shadow:
+                0 0 10px #ffdd55,
+                0 0 20px #ff9d00;
+        }
+        to {
+            text-shadow:
+                0 0 20px #fff,
+                0 0 40px #ffd700,
+                0 0 70px #ff6f00;
+        }
+    }
+
+    .subtitle {
+        font-size: 22px;
+        margin-top: 10px;
+        letter-spacing: 2px;
+    }
+
+    /* ---------- RAKHI ---------- */
+
+    .rakhi-area {
+        margin: 35px auto;
+        width: 210px;
+        height: 210px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .rakhi {
+        width: 125px;
+        height: 125px;
+        border-radius: 50%;
+        background:
+            radial-gradient(circle, #fff 0 8%, #ffd700 9% 20%, #ff4f81 21% 35%, #8e2de2 36% 55%, #ffd700 56% 100%);
+        border: 8px solid #ffd700;
+        box-shadow:
+            0 0 15px #fff,
+            0 0 35px #ffd700,
+            0 0 60px #ff4d00;
+        animation: rotateRakhi 8s linear infinite;
+        position: relative;
+        z-index: 3;
+    }
+
+    .rakhi::before,
+    .rakhi::after {
+        content: "✦";
+        position: absolute;
+        color: #fff;
+        font-size: 25px;
+        text-shadow: 0 0 10px #fff;
+    }
+
+    .rakhi::before {
+        top: 12px;
+        left: 45px;
+    }
+
+    .rakhi::after {
+        bottom: 12px;
+        right: 45px;
+    }
+
+    @keyframes rotateRakhi {
+        0% {
+            transform: rotate(0deg);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    .thread {
+        position: absolute;
+        width: 100%;
+        height: 14px;
+        background: linear-gradient(90deg, #ff1744, #ffd700, #ff1744);
+        border-radius: 20px;
+        box-shadow: 0 0 15px #ffd700;
+    }
+
+    /* ---------- MESSAGE CARD ---------- */
+
+    .card {
+        margin: 30px auto;
+        max-width: 800px;
+        padding: 35px 30px;
+        border-radius: 30px;
+
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+
+        border: 2px solid rgba(255,255,255,0.35);
+
+        box-shadow:
+            0 15px 40px rgba(0,0,0,0.25),
+            inset 0 0 30px rgba(255,255,255,0.08);
+
+        animation: cardFloat 4s ease-in-out infinite;
+    }
+
+    @keyframes cardFloat {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-8px);
+        }
+    }
+
+    .card h2 {
+        font-family: Georgia, serif;
+        font-size: 35px;
+        color: #ffe082;
+        margin-bottom: 20px;
+    }
+
+    .card p {
+        font-size: 19px;
+        line-height: 1.8;
+    }
+
+    /* ---------- SISTERS ---------- */
+
+    .sisters-title {
+        font-size: 35px;
+        font-family: Georgia, serif;
+        margin: 50px 0 25px;
+        color: #ffe082;
+    }
+
+    .sisters {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .sister-card {
+        width: 280px;
+        padding: 25px;
+        border-radius: 25px;
+        background: rgba(255,255,255,0.16);
+        border: 1px solid rgba(255,255,255,0.35);
+        backdrop-filter: blur(10px);
+        transition: 0.4s;
+    }
+
+    .sister-card:hover {
+        transform: translateY(-12px) scale(1.04);
+        box-shadow: 0 15px 40px rgba(255,215,0,0.4);
+    }
+
+    .sister-icon {
+        font-size: 60px;
+        margin-bottom: 12px;
+    }
+
+    .sister-card h3 {
+        font-size: 26px;
+        color: #ffe082;
+        margin-bottom: 10px;
+    }
+
+    .sister-card p {
+        line-height: 1.6;
+    }
+
+    /* ---------- SURPRISE BUTTON ---------- */
+
+    .surprise-btn {
+        margin-top: 40px;
+        padding: 17px 35px;
+        border: none;
+        border-radius: 50px;
+        background: linear-gradient(45deg, #ffd700, #ff8c00);
+        color: #6a0dad;
+        font-size: 19px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow:
+            0 0 15px #ffd700,
+            0 0 30px rgba(255,215,0,0.5);
+        transition: 0.3s;
+    }
+
+    .surprise-btn:hover {
+        transform: scale(1.1);
+        box-shadow:
+            0 0 25px #fff,
+            0 0 50px #ffd700;
+    }
+
+    /* ---------- HIDDEN MESSAGE ---------- */
+
+    #surprise {
+        display: none;
+        margin: 30px auto;
+        max-width: 750px;
+        padding: 30px;
+        border-radius: 25px;
+        background: rgba(0,0,0,0.2);
+        border: 2px solid #ffd700;
+        animation: reveal 1s ease;
+    }
+
+    #surprise h2 {
+        color: #ffd700;
+        font-family: Georgia, serif;
+        margin-bottom: 15px;
+    }
+
+    #surprise p {
+        font-size: 20px;
+        line-height: 1.8;
+    }
+
+    @keyframes reveal {
+        from {
+            opacity: 0;
+            transform: scale(0.7);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    /* ---------- DIVIDER ---------- */
+
+    .divider {
+        margin: 45px auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        font-size: 25px;
+    }
+
+    .divider::before,
+    .divider::after {
+        content: "";
+        width: 120px;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #ffd700);
+    }
+
+    .divider::after {
+        background: linear-gradient(90deg, #ffd700, transparent);
+    }
+
+    /* ---------- FOOTER ---------- */
+
+    footer {
+        margin-top: 60px;
+        padding: 35px 20px;
+        border-top: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .love {
+        font-size: 30px;
+        color: #ffccd5;
+        font-family: Georgia, serif;
+        animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.08);
+        }
+    }
+
+    .created {
+        margin-top: 18px;
+        font-size: 18px;
+        letter-spacing: 3px;
+        color: #ffe082;
+        font-weight: bold;
+    }
+
+    .lots-love {
+        margin-top: 15px;
+        font-size: 38px;
+        font-family: Georgia, serif;
+        font-weight: bold;
+        color: white;
+        text-shadow: 0 0 15px #ff69b4;
+    }
+
+    /* ---------- MOBILE ---------- */
+
+    @media (max-width: 600px) {
+        .card {
+            padding: 25px 18px;
+        }
+
+        .card p {
+            font-size: 17px;
+        }
+
+        .sister-card {
+            width: 90%;
+        }
+
+        .divider::before,
+        .divider::after {
+            width: 60px;
+        }
+
+        .lots-love {
+            font-size: 30px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating Decorations -->
+<div class="floating" style="left:5%; animation-duration:7s;">🌸</div>
+<div class="floating" style="left:15%; animation-duration:10s;">❤️</div>
+<div class="floating" style="left:27%; animation-duration:8s;">✨</div>
+<div class="floating" style="left:40%; animation-duration:11s;">🌺</div>
+<div class="floating" style="left:52%; animation-duration:7s;">💖</div>
+<div class="floating" style="left:65%; animation-duration:9s;">🪷</div>
+<div class="floating" style="left:78%; animation-duration:12s;">✨</div>
+<div class="floating" style="left:90%; animation-duration:8s;">❤️</div>
+
+<div class="container">
+
+    <!-- Top -->
+    <div class="top-decoration">
+        🪷 ✨ 🪷 ✨ 🪷
+    </div>
+
+    <h1>Happy Raksha Bandhan</h1>
+
+    <div class="subtitle">
+        To My Amazing Sisters ❤️
+    </div>
+
+    <!-- Rakhi -->
+    <div class="rakhi-area">
+        <div class="thread"></div>
+        <div class="rakhi"></div>
+    </div>
+
+    <!-- Main Message -->
+    <div class="card">
+        <h2>Dear Sisters 💕</h2>
+
+        <p>
+            On this beautiful day of Raksha Bandhan,
+            I just want to say how lucky I am to have
+            sisters like you in my life. ❤️
+        </p>
+
+        <br>
+
+        <p>
+            From annoying each other to laughing together,
+            from little fights to unforgettable memories —
+            every moment with you is special.
+        </p>
+
+        <br>
+
+        <p>
+            You are not just my sisters,
+            you are a beautiful part of my life
+            and memories that I will always treasure. 🌸
+        </p>
+
+        <br>
+
+        <p>
+            May our bond always stay strong,
+            no matter how much we grow up or
+            how far life takes us. 🫶
+        </p>
+    </div>
+
+    <div class="divider">
+        ✨ ❤️ ✨
+    </div>
+
+    <!-- Sisters -->
+    <h2 class="sisters-title">For My Special Sisters 🌷</h2>
+
+    <div class="sisters">
+
+        <div class="sister-card">
+            <div class="sister-icon">👩🏻‍🦰</div>
+            <h3>My Lovely Sister</h3>
+            <p>
+                Thank you for all the memories,
+                laughter and countless moments
+                that make life more beautiful. ❤️
+            </p>
+        </div>
+
+        <div class="sister-card">
+            <div class="sister-icon">👩🏻‍🦱</div>
+            <h3>My Sweet Sister</h3>
+            <p>
+                No matter how much we argue,
+                you will always have a special
+                place in my heart. 💖
+            </p>
+        </div>
+
+        <div class="sister-card">
+            <div class="sister-icon">👩🏻</div>
+            <h3>My Amazing Sister</h3>
+            <p>
+                Keep smiling, keep shining,
+                and always remember that
+                your brother loves you! 🌸
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Surprise -->
+    <button class="surprise-btn" onclick="showSurprise()">
+        🎁 Open Your Surprise 🎁
+    </button>
+
+    <div id="surprise">
+        <h2>💝 A Little Secret Message 💝</h2>
+
+        <p>
+            No matter how many fights we have...
+            No matter how much you irritate me...
+            😂😂😂
+        </p>
+
+        <br>
+
+        <p>
+            You will always be my sisters,
+            my partners in crime,
+            and some of the most important people
+            in my life. ❤️
+        </p>
+
+        <br>
+
+        <p>
+            Happy Raksha Bandhan! 🪷
+            Keep smiling always! ✨
+        </p>
+    </div>
+
+    <div class="divider">
+        🌸 💕 🌸
+    </div>
+
+    <!-- Final -->
+    <footer>
+
+        <div class="love">
+            ❤️ With lots of love ❤️
+        </div>
+
+        <div class="created">
+            created by RUDRA & PRATHIT
+        </div>
+
+        <div class="lots-love">
+            LOTS OF LOVE 💕
+        </div>
+
+        <div style="margin-top:20px; font-size:25px;">
+            🪷 ✨ 🎀 ❤️ 🎀 ✨ 🪷
+        </div>
+
+    </footer>
+
+</div>
+
+<script>
+
+    /* Surprise message */
+    function showSurprise() {
+
+        const surprise = document.getElementById("surprise");
+
+        if (surprise.style.display === "block") {
+            surprise.style.display = "none";
+        } else {
+            surprise.style.display = "block";
+
+            createHearts();
+
+            surprise.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    }
+
+
+    /* Create heart burst */
+    function createHearts() {
+
+        for (let i = 0; i < 30; i++) {
+
+            const heart = document.createElement("div");
+
+            heart.innerHTML =
+                ["❤️", "💖", "💕", "💗", "✨"][Math.floor(Math.random() * 5)];
+
+            heart.style.position = "fixed";
+            heart.style.left = "50%";
+            heart.style.top = "50%";
+            heart.style.fontSize =
+                (15 + Math.random() * 25) + "px";
+
+            heart.style.zIndex = "999";
+            heart.style.pointerEvents = "none";
+
+            document.body.appendChild(heart);
+
+            const angle = Math.random() * Math.PI * 2;
+            const distance = 150 + Math.random() * 350;
+
+            const x = Math.cos(angle) * distance;
+            const y = Math.sin(angle) * distance;
+
+            heart.animate(
+                [
+                    {
+                        transform: "translate(-50%, -50%) scale(0)",
+                        opacity: 1
+                    },
+                    {
+                        transform:
+                            `translate(calc(-50% + ${x}px), calc(-50% + ${y}px)) scale(1.5)`,
+                        opacity: 0
+                    }
+                ],
+                {
+                    duration: 1200 + Math.random() * 800,
+                    easing: "cubic-bezier(.17,.67,.83,.67)"
+                }
+            );
+
+            setTimeout(() => {
+                heart.remove();
+            }, 2200);
+        }
+    }
+
+
+    /* Extra sparkle when clicking anywhere */
+    document.addEventListener("click", function(e) {
+
+        const sparkle = document.createElement("div");
+
+        sparkle.innerHTML = "✨";
+        sparkle.style.position = "fixed";
+        sparkle.style.left = e.clientX + "px";
+        sparkle.style.top = e.clientY + "px";
+        sparkle.style.fontSize = "22px";
+        sparkle.style.pointerEvents = "none";
+        sparkle.style.zIndex = "1000";
+
+        document.body.appendChild(sparkle);
+
+        sparkle.animate(
+            [
+                {
+                    transform: "scale(0) rotate(0deg)",
+                    opacity: 1
+                },
+                {
+                    transform: "scale(1.8) rotate(180deg)",
+                    opacity: 0
+                }
+            ],
+            {
+                duration: 700
+            }
+        );
+
+        setTimeout(() => sparkle.remove(), 700);
+    });
+
+</script>
+
+</body>
+</html>
